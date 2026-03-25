@@ -1,0 +1,100 @@
+[
+  {
+    "id": "ep-001-01",
+    "animeId": "anime-001",
+    "episode": 1,
+    "title": "Cruelty",
+    "thumbnail": "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=400&h=225&fit=crop",
+    "duration": "23:40",
+    "airDate": "2019-04-06",
+    "video": {
+      "360p": { "server1": "https://drive.google.com/file/d/demo360p/preview", "server2": "https://top4top.io/demo360p" },
+      "720p": { "server1": "https://drive.google.com/file/d/demo720p/preview", "server2": "https://top4top.io/demo720p" },
+      "1080p": { "server1": "https://drive.google.com/file/d/demo1080p/preview" }
+    }
+  },
+  {
+    "id": "ep-001-02",
+    "animeId": "anime-001",
+    "episode": 2,
+    "title": "Trainer Sakonji Urokodaki",
+    "thumbnail": "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=400&h=225&fit=crop",
+    "duration": "23:40",
+    "airDate": "2019-04-13",
+    "video": {
+      "360p": { "server1": "https://drive.google.com/file/d/demo360p2/preview", "server2": "https://top4top.io/demo360p2" },
+      "720p": { "server1": "https://drive.google.com/file/d/demo720p2/preview" },
+      "1080p": { "server1": "https://drive.google.com/file/d/demo1080p2/preview" }
+    }
+  },
+  {
+    "id": "ep-001-03",
+    "animeId": "anime-001",
+    "episode": 3,
+    "title": "Sabito and Makomo",
+    "thumbnail": "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=400&h=225&fit=crop",
+    "duration": "23:40",
+    "airDate": "2019-04-20",
+    "video": {
+      "360p": { "server1": "https://drive.google.com/file/d/demo360p3/preview" },
+      "720p": { "server1": "https://drive.google.com/file/d/demo720p3/preview", "server2": "https://top4top.io/demo720p3" },
+      "1080p": { "server1": "https://drive.google.com/file/d/demo1080p3/preview" }
+    }
+  },
+  {
+    "id": "ep-002-01",
+    "animeId": "anime-002",
+    "episode": 1,
+    "title": "To You, in 2000 Years",
+    "thumbnail": "https://images.unsplash.com/photo-1612178537253-bccd437b730e?w=400&h=225&fit=crop",
+    "duration": "24:00",
+    "airDate": "2013-04-07",
+    "video": {
+      "360p": { "server1": "https://drive.google.com/file/d/aot360p/preview", "server2": "https://top4top.io/aot360p" },
+      "720p": { "server1": "https://drive.google.com/file/d/aot720p/preview" },
+      "1080p": { "server1": "https://drive.google.com/file/d/aot1080p/preview" }
+    }
+  },
+  {
+    "id": "ep-002-02",
+    "animeId": "anime-002",
+    "episode": 2,
+    "title": "That Day",
+    "thumbnail": "https://images.unsplash.com/photo-1612178537253-bccd437b730e?w=400&h=225&fit=crop",
+    "duration": "24:00",
+    "airDate": "2013-04-14",
+    "video": {
+      "360p": { "server1": "https://drive.google.com/file/d/aot360p2/preview" },
+      "720p": { "server1": "https://drive.google.com/file/d/aot720p2/preview", "server2": "https://top4top.io/aot720p2" },
+      "1080p": { "server1": "https://drive.google.com/file/d/aot1080p2/preview" }
+    }
+  },
+  {
+    "id": "ep-003-01",
+    "animeId": "anime-003",
+    "episode": 1,
+    "title": "Ryomen Sukuna",
+    "thumbnail": "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?w=400&h=225&fit=crop",
+    "duration": "23:40",
+    "airDate": "2020-10-03",
+    "video": {
+      "360p": { "server1": "https://drive.google.com/file/d/jjk360p/preview", "server2": "https://top4top.io/jjk360p" },
+      "720p": { "server1": "https://drive.google.com/file/d/jjk720p/preview" },
+      "1080p": { "server1": "https://drive.google.com/file/d/jjk1080p/preview", "server2": "https://top4top.io/jjk1080p" }
+    }
+  },
+  {
+    "id": "ep-005-01",
+    "animeId": "anime-005",
+    "episode": 1,
+    "title": "Your Name (Full Movie)",
+    "thumbnail": "https://images.unsplash.com/photo-1518640467707-6811f4a6ab73?w=400&h=225&fit=crop",
+    "duration": "1:46:00",
+    "airDate": "2016-08-26",
+    "video": {
+      "360p": { "server1": "https://drive.google.com/file/d/yn360p/preview", "server2": "https://top4top.io/yn360p" },
+      "720p": { "server1": "https://drive.google.com/file/d/yn720p/preview" },
+      "1080p": { "server1": "https://drive.google.com/file/d/yn1080p/preview" }
+    }
+  }
+]

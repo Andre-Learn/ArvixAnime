@@ -1,0 +1,26 @@
+[
+  {
+    "id": "banner-001",
+    "animeId": "anime-001",
+    "image": "https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?w=1280&h=720&fit=crop",
+    "link": "/anime/demon-slayer-kimetsu-no-yaiba",
+    "title": "Demon Slayer",
+    "subtitle": "Season 3 Now Available"
+  },
+  {
+    "id": "banner-002",
+    "animeId": "anime-002",
+    "image": "https://images.unsplash.com/photo-1559181567-c3190ca9be46?w=1280&h=720&fit=crop",
+    "link": "/anime/attack-on-titan",
+    "title": "Attack on Titan",
+    "subtitle": "The Final Season"
+  },
+  {
+    "id": "banner-003",
+    "animeId": "anime-003",
+    "image": "https://images.unsplash.com/photo-1541701494587-cb58502866ab?w=1280&h=720&fit=crop",
+    "link": "/anime/jujutsu-kaisen",
+    "title": "Jujutsu Kaisen",
+    "subtitle": "Season 2 Available Now"
+  }
+]
